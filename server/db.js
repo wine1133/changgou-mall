@@ -206,14 +206,14 @@ function seedDatabase() {
   db.exec('BEGIN IMMEDIATE')
   try {
     const addUser = db.prepare('INSERT INTO users (username, password_hash, nickname, phone, avatar, role) VALUES (?, ?, ?, ?, ?, ?)')
-    addUser.run('demo', hash, '畅购体验官', '13800138000', '', 'user')
-    addUser.run('admin', adminHash, '畅购管理员', '13900139000', '', 'admin')
+    addUser.run('demo', hash, '兔南畅购体验官', '13800138000', '', 'user')
+    addUser.run('admin', adminHash, '兔南畅购管理员', '13900139000', '', 'admin')
     addUser.run('xiaoman', hash, '小满', '', '', 'user')
     addUser.run('ayou', hash, '阿柚', '', '', 'user')
     addUser.run('lynn', hash, 'Lynn', '', '', 'user')
 
     const addMerchant = db.prepare('INSERT INTO merchants (name, short_name, description, rating, followers, color) VALUES (?, ?, ?, ?, ?, ?)')
-    addMerchant.run('畅购自营旗舰店', '畅购自营', '官方严选，正品保障。从生活细节出发，为用户挑选兼具品质与设计感的好物。', 4.9, 2860000, '#ff4b2b')
+    addMerchant.run('兔南畅购自营旗舰店', '兔南畅购自营', '官方严选，正品保障。从生活细节出发，为用户挑选兼具品质与设计感的好物。', 4.9, 2860000, '#ff4b2b')
     addMerchant.run('极客数码旗舰店', '极客数码', '专注前沿科技与智能生活，提供专业数码产品与贴心售后服务。', 4.9, 1830000, '#2368e8')
     addMerchant.run('花漾个护旗舰店', '花漾个护', '以温和配方呵护每一寸肌肤，让日常护理成为轻松愉悦的仪式。', 4.8, 960000, '#e6538d')
     addMerchant.run('栖居生活馆', '栖居生活', '发现家居、穿搭与运动中的松弛感，让理想生活触手可及。', 4.8, 1250000, '#2f8f6b')
@@ -233,7 +233,7 @@ function seedDatabase() {
 
     const addBrand = db.prepare('INSERT INTO brands (name, image, letter, seq) VALUES (?, ?, ?, ?)')
     ;[
-      ['畅购严选', '/brands/changgou.svg', 'C', 10],
+      ['兔南畅购严选', '/brands/changgou.svg', 'T', 10],
       ['极客数码', '/brands/geek.svg', 'G', 20],
       ['花漾个护', '/brands/flora.svg', 'H', 30],
       ['栖居生活', '/brands/dwell.svg', 'Q', 40],
@@ -250,12 +250,12 @@ function seedDatabase() {
     `)
     productSeed.forEach((product) => {
       const image = `/images/products/${product.image}.jpg`
-      const description = `${product.name}，为日常带来恰到好处的品质升级。${product.subtitle}。畅购商城严选正品，支持 7 天无理由退换，并由品牌官方提供完整售后服务。`
+      const description = `${product.name}，为日常带来恰到好处的品质升级。${product.subtitle}。兔南畅购商城严选正品，支持 7 天无理由退换，并由品牌官方提供完整售后服务。`
       addProduct.run(product.merchant, product.type, product.name, product.subtitle, description, product.price, product.original, product.stock, product.sales, product.rating, image, JSON.stringify([image]), product.tag, product.featured, JSON.stringify(product.specs))
     })
 
     const addAddress = db.prepare('INSERT INTO addresses (user_id, name, phone, region, detail, is_default) VALUES (?, ?, ?, ?, ?, 1)')
-    addAddress.run(1, '畅购体验官', '13800138000', '上海市 浦东新区', '世纪大道 100 号 畅购公寓 8 栋 1201 室')
+    addAddress.run(1, '兔南畅购体验官', '13800138000', '上海市 浦东新区', '世纪大道 100 号 兔南畅购公寓 8 栋 1201 室')
 
     const addCart = db.prepare('INSERT INTO cart (user_id, product_id, quantity) VALUES (?, ?, ?)')
     addCart.run(1, 7, 1)
@@ -269,7 +269,7 @@ function seedDatabase() {
       (user_id, order_no, status, subtotal, shipping_fee, discount, total, address_name, address_phone, address_text, created_at, paid_at, shipped_at, completed_at)
       VALUES (?, ?, 'completed', ?, 0, 2000, ?, ?, ?, ?, datetime('now', '-12 days'), datetime('now', '-12 days'), datetime('now', '-10 days'), datetime('now', '-7 days'))
     `)
-    const orderResult = addOrder.run(1, 'MX20240518000188', 89900, 87900, '畅购体验官', '13800138000', '上海市 浦东新区 世纪大道 100 号 畅购公寓 8 栋 1201 室')
+    const orderResult = addOrder.run(1, 'MX20240518000188', 89900, 87900, '兔南畅购体验官', '13800138000', '上海市 浦东新区 世纪大道 100 号 兔南畅购公寓 8 栋 1201 室')
     const orderId = Number(orderResult.lastInsertRowid)
     db.prepare('INSERT INTO order_items (order_id, product_id, product_name, product_image, price, quantity) VALUES (?, ?, ?, ?, ?, ?)')
       .run(orderId, 1, productSeed[0].name, '/images/products/headphones.jpg', 89900, 1)
@@ -279,7 +279,7 @@ function seedDatabase() {
       const user = db.prepare('SELECT id FROM users WHERE nickname = ?').get(nickname)
       addComment.run(productId, user.id, null, content, rating, `-${index + 2} days`)
     })
-    addComment.run(1, 1, orderId, '用了一周才来评价，通勤和办公都很合适，畅购自营发货也很快。', 5, '-6 days')
+    addComment.run(1, 1, orderId, '用了一周才来评价，通勤和办公都很合适，兔南畅购自营发货也很快。', 5, '-6 days')
 
     db.exec('COMMIT')
   } catch (error) {

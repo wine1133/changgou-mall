@@ -66,7 +66,7 @@ export function ShopProvider({ children }) {
     setUser(data.user)
     setCart({ items: [], count: 0, subtotal: 0 })
     setFavoriteIds([])
-    notify('注册成功，开启你的畅购之旅')
+    notify('注册成功，开启你的兔南畅购之旅')
     return data.user
   }
 

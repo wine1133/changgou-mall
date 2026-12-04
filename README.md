@@ -1,9 +1,9 @@
-# 畅购商城 CHANGGOU MALL
+# 兔南畅购商城 TUNAN CHANGGOU MALL
 
 [![CI](https://github.com/wine1133/changgou-mall/actions/workflows/ci.yml/badge.svg)](https://github.com/wine1133/changgou-mall/actions/workflows/ci.yml)
 [![Deploy GitHub Pages](https://github.com/wine1133/changgou-mall/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/wine1133/changgou-mall/actions/workflows/deploy-pages.yml)
 
-一个可直接运行、可上云体验的 B2C 全栈电商项目。围绕《畅购项目 day01》的业务范围，完整实现了品牌增删改查、商品管理、购物车、订单、会员、地址、评价与运营后台。
+一个可直接运行、可上云体验的 B2C 全栈电商项目。围绕《兔南畅购项目 day01》的业务范围，完整实现了品牌增删改查、商品管理、购物车、订单、会员、地址、评价与运营后台。
 
 > 文档中的课程要求被当作需求资料使用；本项目是独立实现的可运行版本。
 
@@ -42,7 +42,7 @@ Windows 用户双击 `一键部署上云.bat`。脚本会构建 Vercel Build Out
 
 ## 界面预览
 
-![畅购商城首页](docs/screenshots/home-desktop.png)
+![兔南畅购商城首页](docs/screenshots/home-desktop.png)
 
 ![品牌管理后台](docs/screenshots/admin-brands.png)
 
@@ -80,7 +80,7 @@ database/schema.sql        SQLite 数据库结构
 database/mysql-changgou.sql MySQL 8.0 数据模型
 api/index.js               Vercel Serverless 入口
 scripts/                   构建、部署与数据库结构导出
-public/brands/             畅购品牌视觉素材
+public/brands/             兔南畅购品牌视觉素材
 public/images/             本地商品图片
 docs/screenshots/          界面截图
 ```

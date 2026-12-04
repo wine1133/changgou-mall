@@ -96,7 +96,7 @@ export default function Orders() {
                     {order.items.map((item) => (
                       <Link to={`/product/${item.productId}`} className="order-item" key={item.id}>
                         <img src={assetUrl(item.productImage)} alt={item.productName} />
-                        <div><h3>{item.productName}</h3><p>畅购自营 · 官方正品</p><span>¥{money(item.price)} × {item.quantity}</span></div>
+                        <div><h3>{item.productName}</h3><p>兔南畅购自营 · 官方正品</p><span>¥{money(item.price)} × {item.quantity}</span></div>
                       </Link>
                     ))}
                   </div>
@@ -121,7 +121,7 @@ export default function Orders() {
           })}
         </div>
       ) : (
-        <EmptyState title={active === 'all' ? '还没有订单' : '这个分类下没有订单'} description="挑一件喜欢的好物，开启你的畅购生活。" action="去逛逛" to="/products" />
+        <EmptyState title={active === 'all' ? '还没有订单' : '这个分类下没有订单'} description="挑一件喜欢的好物，开启你的兔南畅购生活。" action="去逛逛" to="/products" />
       )}
     </div>
   )

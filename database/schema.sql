@@ -1,4 +1,4 @@
--- 畅购商城 SQLite 数据库结构
+-- 兔南畅购商城 SQLite 数据库结构
 -- 由 npm run db:schema 生成；运行时数据位于 data/changgou-mall.db
 PRAGMA foreign_keys = ON;
 

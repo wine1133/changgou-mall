@@ -54,9 +54,9 @@ export default function Auth() {
         <section className="auth-visual">
           <div className="auth-visual-top"><Logo light /><Link to="/">返回首页 <ArrowRight size={15} /></Link></div>
           <div className="auth-visual-copy">
-            <span className="section-eyebrow">WELCOME TO CHANGGOU MALL</span>
+            <span className="section-eyebrow">WELCOME TO TUNAN CHANGGOU MALL</span>
             <h1>把喜欢的生活<br />慢慢装进日常</h1>
-            <p>精选全球好物，认真对待每一次选择。<br />加入畅购，解锁专属会员权益。</p>
+            <p>精选全球好物，认真对待每一次选择。<br />加入兔南畅购，解锁专属会员权益。</p>
             <div className="auth-benefits"><span><BadgeCheck /> 100% 正品保障</span><span><Gift /> 新人首单立减 20 元</span><span><Star /> 会员积分兑好礼</span></div>
           </div>
           <div className="auth-product-collage">
@@ -65,12 +65,12 @@ export default function Auth() {
             <img className="collage-three" src={assetUrl('/images/products/watch.jpg')} alt="手表" />
             <span className="collage-badge"><Sparkles size={15} /><strong>4.9</strong><small>10,000+ 条好评</small></span>
           </div>
-          <div className="auth-quote"><span>“</span><p>生活不是等待风暴过去，而是学会在雨中跳舞。</p><small>CHANGGOU MALL · 理想生活提案</small></div>
+          <div className="auth-quote"><span>“</span><p>生活不是等待风暴过去，而是学会在雨中跳舞。</p><small>TUNAN CHANGGOU MALL · 理想生活提案</small></div>
         </section>
 
         <section className="auth-form-panel">
           <div className="auth-form-wrap">
-            <header><span className="auth-mini-logo">C</span><h2>{isRegister ? '创建畅购账号' : '欢迎回来'}</h2><p>{isRegister ? '注册即享新人专属礼遇' : '登录后继续你的理想生活探索'}</p></header>
+            <header><span className="auth-mini-logo">T</span><h2>{isRegister ? '创建兔南畅购账号' : '欢迎回来'}</h2><p>{isRegister ? '注册即享新人专属礼遇' : '登录后继续你的理想生活探索'}</p></header>
             <div className="auth-tabs"><Link className={!isRegister ? 'active' : ''} to={`/login${location.search}`}>登录</Link><Link className={isRegister ? 'active' : ''} to={`/register${location.search}`}>注册</Link></div>
             <form className="auth-form" onSubmit={submit}>
               {isRegister ? (
@@ -91,7 +91,7 @@ export default function Auth() {
                   <div className="auth-options"><label><input type="checkbox" defaultChecked /> 记住我</label><button type="button">忘记密码？</button></div>
                 </>
               )}
-              <button type="submit" className="button button-primary auth-submit" disabled={loading}>{loading ? '请稍候...' : isRegister ? '注册并登录' : '登录畅购'} <ArrowRight size={18} /></button>
+              <button type="submit" className="button button-primary auth-submit" disabled={loading}>{loading ? '请稍候...' : isRegister ? '注册并登录' : '登录兔南畅购'} <ArrowRight size={18} /></button>
             </form>
 
             {!isRegister && (
@@ -101,9 +101,9 @@ export default function Auth() {
               </div>
             )}
 
-            <div className="auth-switch">{isRegister ? '已有畅购账号？' : '还没有账号？'} <Link to={isRegister ? `/login${location.search}` : `/register${location.search}`}>{isRegister ? '立即登录' : '免费注册'}</Link></div>
+            <div className="auth-switch">{isRegister ? '已有兔南畅购账号？' : '还没有账号？'} <Link to={isRegister ? `/login${location.search}` : `/register${location.search}`}>{isRegister ? '立即登录' : '免费注册'}</Link></div>
           </div>
-          <footer className="auth-footer"><span><ShieldCheck size={13} /> 安全加密</span><span>© 2026 畅购商城</span><span>客服 400-820-8820</span></footer>
+          <footer className="auth-footer"><span><ShieldCheck size={13} /> 安全加密</span><span>© 2026 兔南畅购商城</span><span>客服 400-820-8820</span></footer>
         </section>
       </div>
     </div>

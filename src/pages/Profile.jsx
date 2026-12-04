@@ -96,7 +96,7 @@ export default function Profile() {
             <span className="profile-avatar">{user.nickname.slice(0, 1)}</span>
             <h2>{user.nickname}</h2>
             <p><Crown size={13} /> 黄金会员 · 成长值 1,280</p>
-            <span className="profile-level">CHANGGOU MEMBER</span>
+            <span className="profile-level">TUNAN CHANGGOU MEMBER</span>
           </div>
           <nav>
             {navItems.map((item) => {

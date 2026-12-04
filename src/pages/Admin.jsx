@@ -23,7 +23,7 @@ const imageOptions = [
 ]
 
 const brandImageOptions = [
-  ['/brands/changgou.svg', '畅购严选'], ['/brands/geek.svg', '极客数码'],
+  ['/brands/changgou.svg', '兔南畅购严选'], ['/brands/geek.svg', '极客数码'],
   ['/brands/flora.svg', '花漾个护'], ['/brands/dwell.svg', '栖居生活'],
   ['/brands/lightyear.svg', '光年科技'], ['/brands/mountain.svg', '山岚食品'],
   ['/brands/wild.svg', '轻野运动'], ['/brands/daily.svg', '日常研究所']
@@ -208,13 +208,13 @@ export default function Admin() {
       <div className="breadcrumb"><Link to="/">首页</Link><ChevronRight size={14} /><span>管理后台</span></div>
       <div className="admin-layout">
         <aside className="admin-sidebar">
-          <div className="admin-brand"><span><Store /></span><div><strong>畅购商家中心</strong><small>CHANGGOU MALL ADMIN</small></div></div>
+          <div className="admin-brand"><span><Store /></span><div><strong>兔南畅购商家中心</strong><small>TUNAN CHANGGOU MALL ADMIN</small></div></div>
           <nav>{nav.map((item) => { const Icon = item.icon; return <button type="button" key={item.key} className={active === item.key ? 'active' : ''} onClick={() => setActive(item.key)}><Icon size={19} />{item.label}<ChevronRight size={15} /></button> })}</nav>
           <div className="admin-sidebar-footer"><Sparkles /><p>数据每 30 秒自动刷新</p><button type="button" onClick={load}><RefreshCw size={14} /> 立即刷新</button></div>
         </aside>
 
         <div className="admin-main">
-          <header className="admin-topbar"><div><span>{new Date().toLocaleDateString('zh-CN', { year: 'numeric', month: 'long', day: 'numeric', weekday: 'long' })}</span><h1>{nav.find((item) => item.key === active)?.label}</h1></div><div className="admin-user"><span>管</span><div><strong>畅购管理员</strong><small>超级管理员</small></div></div></header>
+          <header className="admin-topbar"><div><span>{new Date().toLocaleDateString('zh-CN', { year: 'numeric', month: 'long', day: 'numeric', weekday: 'long' })}</span><h1>{nav.find((item) => item.key === active)?.label}</h1></div><div className="admin-user"><span>管</span><div><strong>兔南畅购管理员</strong><small>超级管理员</small></div></div></header>
 
           {loading ? <div className="admin-loading"><span /><span /><span /><span /></div> : (
             <>
@@ -257,7 +257,7 @@ export default function Admin() {
                   <div className="admin-table-wrap">
                     <table className="admin-table products-table">
                       <thead><tr><th>商品信息</th><th>分类 / 店铺</th><th>售价</th><th>库存</th><th>销量</th><th>状态</th><th>操作</th></tr></thead>
-                      <tbody>{products.map((product) => <tr key={product.id}><td><div className="admin-product-cell"><img src={assetUrl(product.image)} alt={product.name} /><div><strong>{product.name}</strong><small>{product.tag || '畅购精选'}</small></div></div></td><td><span>{product.typeName}</span><small>{product.merchantShortName}</small></td><td><strong>¥{money(product.price)}</strong><small><del>¥{money(product.originalPrice)}</del></small></td><td><span className={product.stock < 80 ? 'stock-low' : ''}>{product.stock}</span></td><td>{product.sales}</td><td><span className={`table-status ${product.active ? 'on' : 'off'}`}>{product.active ? '在售' : '已下架'}</span></td><td><div className="table-actions"><button type="button" onClick={() => openProduct(product)}><Edit3 size={15} /></button>{product.active && <button type="button" onClick={() => removeProduct(product)}><Trash2 size={15} /></button>}</div></td></tr>)}</tbody>
+                      <tbody>{products.map((product) => <tr key={product.id}><td><div className="admin-product-cell"><img src={assetUrl(product.image)} alt={product.name} /><div><strong>{product.name}</strong><small>{product.tag || '兔南畅购精选'}</small></div></div></td><td><span>{product.typeName}</span><small>{product.merchantShortName}</small></td><td><strong>¥{money(product.price)}</strong><small><del>¥{money(product.originalPrice)}</del></small></td><td><span className={product.stock < 80 ? 'stock-low' : ''}>{product.stock}</span></td><td>{product.sales}</td><td><span className={`table-status ${product.active ? 'on' : 'off'}`}>{product.active ? '在售' : '已下架'}</span></td><td><div className="table-actions"><button type="button" onClick={() => openProduct(product)}><Edit3 size={15} /></button>{product.active && <button type="button" onClick={() => removeProduct(product)}><Trash2 size={15} /></button>}</div></td></tr>)}</tbody>
                     </table>
                   </div>
                 </section>
@@ -306,7 +306,7 @@ export default function Admin() {
       </Modal>
       <Modal open={brandModal} onClose={() => setBrandModal(false)} title={editingBrand ? '编辑品牌' : '新增品牌'} footer={<><button type="button" className="button button-ghost" onClick={() => setBrandModal(false)}>取消</button><button type="submit" form="admin-brand-form" className="button button-primary" disabled={brandSaving}>{brandSaving ? '保存中...' : '保存品牌'}</button></>}>
         <form id="admin-brand-form" className="admin-product-form" onSubmit={saveBrand}>
-          <div className="form-row"><label><span>品牌名称</span><input value={brandForm.name} onChange={(event) => setBrandForm({ ...brandForm, name: event.target.value })} placeholder="例如：畅购严选" required /></label><label><span>品牌首字母</span><input value={brandForm.letter} onChange={(event) => setBrandForm({ ...brandForm, letter: event.target.value })} maxLength="1" placeholder="C" required /></label></div>
+          <div className="form-row"><label><span>品牌名称</span><input value={brandForm.name} onChange={(event) => setBrandForm({ ...brandForm, name: event.target.value })} placeholder="例如：兔南畅购严选" required /></label><label><span>品牌首字母</span><input value={brandForm.letter} onChange={(event) => setBrandForm({ ...brandForm, letter: event.target.value })} maxLength="1" placeholder="T" required /></label></div>
           <div className="form-row"><label><span>排序值</span><input type="number" value={brandForm.seq} onChange={(event) => setBrandForm({ ...brandForm, seq: event.target.value })} /></label><label className="checkbox-line brand-active-line"><input type="checkbox" checked={brandForm.active} onChange={(event) => setBrandForm({ ...brandForm, active: event.target.checked })} /><span>在商城前台展示该品牌</span></label></div>
           <label><span>品牌图标</span><div className="image-picker brand-image-picker">{brandImageOptions.map(([src, label]) => <button type="button" key={src} className={brandForm.image === src ? 'active' : ''} onClick={() => setBrandForm({ ...brandForm, image: src })}><img src={assetUrl(src)} alt={label} /><span>{label}</span></button>)}</div></label>
         </form>

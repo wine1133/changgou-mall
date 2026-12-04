@@ -1,4 +1,4 @@
--- 畅购商城 MySQL 8.0 数据模型
+-- 兔南畅购商城 MySQL 8.0 数据模型
 -- 运行中的演示服务使用同构 SQLite 数据模型；此脚本用于课程/生产 MySQL 环境。
 CREATE DATABASE IF NOT EXISTS changgou DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE changgou;
@@ -140,7 +140,7 @@ CREATE TABLE IF NOT EXISTS tb_comment (
 ) ENGINE=InnoDB;
 
 INSERT IGNORE INTO tb_brand (name, image, letter, seq) VALUES
-('畅购严选', '/brands/changgou.svg', 'C', 10),
+('兔南畅购严选', '/brands/changgou.svg', 'T', 10),
 ('极客数码', '/brands/geek.svg', 'G', 20),
 ('花漾个护', '/brands/flora.svg', 'H', 30),
 ('栖居生活', '/brands/dwell.svg', 'Q', 40),

@@ -3,8 +3,8 @@ import seed from './seed.json'
 const DB_KEY = 'changgou_demo_db_v1'
 
 const demoUsers = [
-  { id: 1, username: 'demo', password: 'demo123', nickname: '畅购体验官', phone: '13800138000', avatar: '', role: 'user', createdAt: '2026-12-01 09:00:00' },
-  { id: 2, username: 'admin', password: 'admin123', nickname: '畅购管理员', phone: '13900139000', avatar: '', role: 'admin', createdAt: '2026-12-01 09:00:00' }
+  { id: 1, username: 'demo', password: 'demo123', nickname: '兔南畅购体验官', phone: '13800138000', avatar: '', role: 'user', createdAt: '2026-12-01 09:00:00' },
+  { id: 2, username: 'admin', password: 'admin123', nickname: '兔南畅购管理员', phone: '13900139000', avatar: '', role: 'admin', createdAt: '2026-12-01 09:00:00' }
 ]
 
 const defaultComments = [
@@ -34,7 +34,7 @@ function initialState() {
     types: clone(seed.types),
     cart: [],
     favorites: [],
-    addresses: [{ id: 1, userId: 1, name: '畅购体验官', phone: '13800138000', region: '上海市 浦东新区', detail: '世纪大道 100 号 畅购公寓 8 栋 1201 室', isDefault: true, createdAt: '2026-12-01 09:10:00' }],
+    addresses: [{ id: 1, userId: 1, name: '兔南畅购体验官', phone: '13800138000', region: '上海市 浦东新区', detail: '世纪大道 100 号 兔南畅购公寓 8 栋 1201 室', isDefault: true, createdAt: '2026-12-01 09:10:00' }],
     orders: [],
     comments: clone(defaultComments)
   }

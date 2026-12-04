@@ -8,15 +8,15 @@ import { useShop } from '../context/ShopContext'
 
 export function Logo({ light = false }) {
   return (
-    <Link to="/" className={`brand ${light ? 'brand-light' : ''}`} aria-label="畅购商城首页">
+    <Link to="/" className={`brand ${light ? 'brand-light' : ''}`} aria-label="兔南畅购商城首页">
       <span className="brand-mark">
         <span className="brand-bag-handle" />
-        <span className="brand-letter">C</span>
+        <span className="brand-letter">T</span>
         <span className="brand-dot" />
       </span>
       <span className="brand-text">
-        <strong>畅购</strong>
-        <small>CHANGGOU MALL</small>
+        <strong>兔南畅购</strong>
+        <small>TUNAN CHANGGOU MALL</small>
       </span>
     </Link>
   )
@@ -45,7 +45,7 @@ export default function Layout({ children }) {
         <div className="container utility-inner">
           <span className="utility-welcome">品质好物，理想生活</span>
           <div className="utility-links">
-            <span>你好，{user ? user.nickname : '欢迎来到畅购'}</span>
+            <span>你好，{user ? user.nickname : '欢迎来到兔南畅购'}</span>
             {user ? (
               <>
                 <Link to="/profile">个人中心</Link>
@@ -111,7 +111,7 @@ export default function Layout({ children }) {
           <NavLink to="/products?category=fashion">服饰鞋包</NavLink>
           <NavLink to="/products?category=beauty">美妆个护</NavLink>
           <NavLink to="/products?category=home">家居家装</NavLink>
-          <NavLink to="/products?merchant=1">畅购自营</NavLink>
+          <NavLink to="/products?merchant=1">兔南畅购自营</NavLink>
           <NavLink to="/products?sort=newest">今日上新</NavLink>
         </div>
       </nav>
@@ -134,10 +134,10 @@ export default function Layout({ children }) {
           <div><h4>购物指南</h4><Link to="/products">购物流程</Link><Link to="/profile">会员介绍</Link><Link to="/orders">订单查询</Link><span>常见问题</span></div>
           <div><h4>配送方式</h4><span>上门自提</span><span>配送服务</span><span>运费说明</span><span>海外配送</span></div>
           <div><h4>售后服务</h4><span>退换货政策</span><span>退款说明</span><span>价格保护</span><span>投诉建议</span></div>
-          <div><h4>关于畅购</h4><span>关于我们</span><span>加入我们</span><span>联系客服</span><span>隐私政策</span></div>
+          <div><h4>关于兔南畅购</h4><span>关于我们</span><span>加入我们</span><span>联系客服</span><span>隐私政策</span></div>
         </div>
         <div className="footer-bottom">
-          <div className="container"><span>© 2026 畅购商城 CHANGGOU MALL</span><span>全栈电商演示项目 · 商品图片来自 Unsplash</span></div>
+          <div className="container"><span>© 2026 兔南畅购商城 TUNAN CHANGGOU MALL</span><span>全栈电商演示项目 · 商品图片来自 Unsplash</span></div>
         </div>
       </footer>
 

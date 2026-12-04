@@ -110,7 +110,7 @@ export default function Cart() {
             <span>商品信息</span><span>单价</span><span>数量</span><span>小计</span><span>操作</span>
           </div>
           <div className="cart-merchant">
-            <div className="cart-merchant-head"><span className="merchant-mini-logo">畅</span><strong>畅购精选</strong><span><Sparkles size={13} /> 满 99 元包邮</span><Link to="/products">进店逛逛 <ChevronRight size={13} /></Link></div>
+            <div className="cart-merchant-head"><span className="merchant-mini-logo">畅</span><strong>兔南畅购精选</strong><span><Sparkles size={13} /> 满 99 元包邮</span><Link to="/products">进店逛逛 <ChevronRight size={13} /></Link></div>
             {cart.items.map((item) => {
               const checked = selected.has(item.id)
               return (
@@ -118,7 +118,7 @@ export default function Cart() {
                   <label className="check-label"><input type="checkbox" checked={checked} onChange={() => toggleItem(item.id)} /><span><Check size={12} /></span></label>
                   <div className="cart-product">
                     <Link to={`/product/${item.productId}`}><img src={assetUrl(item.image)} alt={item.name} /></Link>
-                    <div><Link to={`/product/${item.productId}`}>{item.name}</Link><p>{item.subtitle}</p><span><i>{item.tag || '畅购精选'}</i> 官方自营 · 7 天无理由</span></div>
+                    <div><Link to={`/product/${item.productId}`}>{item.name}</Link><p>{item.subtitle}</p><span><i>{item.tag || '兔南畅购精选'}</i> 官方自营 · 7 天无理由</span></div>
                   </div>
                   <div className="cart-price"><strong>¥{money(item.price)}</strong><del>¥{money(item.originalPrice)}</del></div>
                   <div className="quantity-control cart-quantity"><button type="button" onClick={() => changeQuantity(item, item.quantity - 1)} disabled={item.quantity <= 1}><Minus size={14} /></button><b>{item.quantity}</b><button type="button" onClick={() => changeQuantity(item, item.quantity + 1)} disabled={item.quantity >= item.stock}><Plus size={14} /></button></div>

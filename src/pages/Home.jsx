@@ -86,14 +86,14 @@ export default function Home() {
               <img src={assetUrl(currentSlide.image)} alt={currentSlide.name} />
               <div className="hero-shade" />
               <div className="hero-copy">
-                <span className="hero-kicker"><Sparkles size={14} /> {currentSlide.tag || '精选好物'} · 畅购严选</span>
+                <span className="hero-kicker"><Sparkles size={14} /> {currentSlide.tag || '精选好物'} · 兔南畅购严选</span>
                 <h1>{currentSlide.name}</h1>
                 <p>{currentSlide.subtitle}</p>
                 <div className="hero-price"><small>到手价</small><strong><span>¥</span>{money(currentSlide.price)}</strong><em>限时好价</em></div>
                 <span className="hero-button">立即选购 <ArrowRight size={17} /></span>
               </div>
               <div className="hero-side-note">
-                <span>CHANGGOU SELECTED</span>
+                <span>TUNAN CHANGGOU SELECTED</span>
                 <b>{String(slide + 1).padStart(2, '0')}</b>
                 <small>/ {String(slides.length).padStart(2, '0')}</small>
               </div>
@@ -112,7 +112,7 @@ export default function Home() {
           <div className="member-welcome">
             <span className="member-avatar">{user ? user.nickname.slice(0, 1) : <UserRound size={25} />}</span>
             <div>
-              <p>{user ? `晚上好，${user.nickname}` : 'Hi，欢迎来到畅购'}</p>
+              <p>{user ? `晚上好，${user.nickname}` : 'Hi，欢迎来到兔南畅购'}</p>
               <span>{user ? '会员成长值 1,280 · 黄金会员' : '登录解锁专属会员权益'}</span>
             </div>
           </div>
@@ -134,12 +134,12 @@ export default function Home() {
             )}
           </div>
           <div className="member-benefits">
-            <div className="member-benefits-head"><span>畅购会员</span><em><Crown size={13} /> 尊享 8 大权益</em></div>
+            <div className="member-benefits-head"><span>兔南畅购会员</span><em><Crown size={13} /> 尊享 8 大权益</em></div>
             <div className="benefit-chips"><span>专享价</span><span>生日礼</span><span>积分兑好礼</span><span>极速退款</span></div>
           </div>
           <div className="member-notice">
             <span className="notice-dot" />
-            <p><strong>畅购公告</strong> 新人首单立减 20 元，满 99 元包邮</p>
+            <p><strong>兔南畅购公告</strong> 新人首单立减 20 元，满 99 元包邮</p>
           </div>
         </aside>
       </section>
@@ -154,7 +154,7 @@ export default function Home() {
       <section className="section-block container">
         <div className="section-heading">
           <div>
-            <span className="section-eyebrow">CHANGGOU FLASH SALE</span>
+            <span className="section-eyebrow">TUNAN CHANGGOU FLASH SALE</span>
             <h2>限时好价 <small><Clock3 size={15} /> 距结束</small></h2>
             <div className="countdown">{countdown.map((part, index) => <span key={index}>{part}{index < 2 && <i>:</i>}</span>)}</div>
           </div>
@@ -230,7 +230,7 @@ export default function Home() {
         <div className="brand-story-copy">
           <span className="section-eyebrow">OUR PROMISE</span>
           <h2>认真对待每一件<br />与你生活有关的小事</h2>
-          <p>畅购从全球好物中精挑细选，关注材质、设计与使用体验，也关注你收到包裹时的那一份期待。</p>
+          <p>兔南畅购从全球好物中精挑细选，关注材质、设计与使用体验，也关注你收到包裹时的那一份期待。</p>
           <div className="brand-stats"><span><strong>20+</strong><small>严选单品</small></span><span><strong>4.9</strong><small>平均好评分</small></span><span><strong>98%</strong><small>用户愿意推荐</small></span></div>
           <Link to="/products" className="button button-dark">探索全部好物 <ArrowRight size={16} /></Link>
         </div>

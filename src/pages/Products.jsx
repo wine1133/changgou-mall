@@ -77,7 +77,7 @@ export default function Products() {
 
       <section className="catalog-hero container" style={{ '--catalog-accent': currentCategory?.color || '#fff0eb' }}>
         <div className="catalog-hero-copy">
-          <span className="section-eyebrow">CHANGGOU SELECTED STORE</span>
+          <span className="section-eyebrow">TUNAN CHANGGOU SELECTED STORE</span>
           <h1>{currentCategory ? currentCategory.name : q ? `找到与“${q}”相关的好物` : '认真挑选，值得拥有'}</h1>
           <p>{currentCategory?.description || '从日常灵感出发，挑选兼具好设计、好品质与好体验的生活好物。'}</p>
           <div className="catalog-stats"><span><strong>{total}</strong> 件精选好物</span><span><strong>4.9</strong> 平均评分</span><span><strong>24h</strong> 快速发货</span></div>
@@ -86,7 +86,7 @@ export default function Products() {
           <span className="catalog-orbit orbit-one" />
           <span className="catalog-orbit orbit-two" />
           {currentCategory ? <span className="catalog-art-icon"><CategoryIcon name={currentCategory.icon} size={72} /></span> : <Sparkles size={78} />}
-          <b>{currentCategory?.name || 'CHANGGOU'}</b>
+          <b>{currentCategory?.name || 'TUNAN CHANGGOU'}</b>
         </div>
       </section>
 
@@ -130,7 +130,7 @@ export default function Products() {
               <span>已选条件</span>
               {category && <button type="button" onClick={() => updateParam('category', '')}>{currentCategory?.name || category} <X size={13} /></button>}
               {q && <button type="button" onClick={() => updateParam('q', '')}>“{q}” <X size={13} /></button>}
-              {merchant && <button type="button" onClick={() => updateParam('merchant', '')}>畅购自营 <X size={13} /></button>}
+              {merchant && <button type="button" onClick={() => updateParam('merchant', '')}>兔南畅购自营 <X size={13} /></button>}
               <button type="button" className="clear-filter" onClick={clearFilters}>清空筛选</button>
             </div>
           )}

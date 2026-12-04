@@ -98,17 +98,17 @@ export default function ProductDetail() {
         </div>
 
         <div className="detail-info">
-          <div className="detail-tags"><span className="detail-tag">{product.tag || '畅购精选'}</span><span>{product.typeName}</span><span>官方自营</span></div>
+          <div className="detail-tags"><span className="detail-tag">{product.tag || '兔南畅购精选'}</span><span>{product.typeName}</span><span>官方自营</span></div>
           <h1>{product.name}</h1>
           <p className="detail-subtitle">{product.subtitle}</p>
           <div className="detail-rating-row"><Stars rating={product.rating} /><strong>{product.rating}</strong><span>{reviews.length} 条评价</span><i /> <span>{product.sales} 人已付款</span></div>
           <div className="detail-price-box">
-            <div><small>畅购价</small><strong><span>¥</span>{money(product.price)}</strong>{discount > 0 && <del>¥{money(product.originalPrice)}</del>}<em>已省 ¥{money(product.originalPrice - product.price)}</em></div>
+            <div><small>兔南畅购价</small><strong><span>¥</span>{money(product.price)}</strong>{discount > 0 && <del>¥{money(product.originalPrice)}</del>}<em>已省 ¥{money(product.originalPrice - product.price)}</em></div>
             <p><span>新人券</span> 首单立减 20 元 <b>满 99 元包邮</b></p>
           </div>
           <div className="detail-delivery">
             <span>配送至</span><strong>上海市 浦东新区</strong><em>现货，预计明天送达</em>
-            <span>服务</span><strong>畅购自营发货 · 正品保障 · 7 天无理由退换</strong>
+            <span>服务</span><strong>兔南畅购自营发货 · 正品保障 · 7 天无理由退换</strong>
           </div>
           <div className="detail-quantity-row"><span>数量</span><div className="quantity-control"><button type="button" onClick={() => setQuantity((value) => Math.max(1, value - 1))}><Minus size={15} /></button><b>{quantity}</b><button type="button" onClick={() => setQuantity((value) => Math.min(product.stock, value + 1))}><Plus size={15} /></button></div><small>库存 {product.stock} 件</small></div>
           <div className="detail-actions">
@@ -182,7 +182,7 @@ export default function ProductDetail() {
 
           {tab === 'service' && (
             <div className="service-panel">
-              <div><ShieldCheck /><h3>正品保障</h3><p>畅购商城所售商品均由品牌官方或授权渠道供货，支持专柜验货。</p></div>
+              <div><ShieldCheck /><h3>正品保障</h3><p>兔南畅购商城所售商品均由品牌官方或授权渠道供货，支持专柜验货。</p></div>
               <div><RotateCcw /><h3>7 天无理由退换</h3><p>商品签收后 7 天内，在不影响二次销售的情况下可申请退换货。</p></div>
               <div><Truck /><h3>快速配送</h3><p>现货商品付款后 24 小时内出库，主要城市预计 1-3 天送达。</p></div>
               <div><PackageCheck /><h3>破损包赔</h3><p>运输途中出现破损，请在签收后 48 小时内联系客服处理。</p></div>

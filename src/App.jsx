@@ -23,7 +23,7 @@ function ScrollToTop() {
 function Protected({ children, admin = false }) {
   const { user, authLoading } = useShop()
   const location = useLocation()
-  if (authLoading) return <div className="page-loader"><span /><p>正在准备你的畅购空间...</p></div>
+  if (authLoading) return <div className="page-loader"><span /><p>正在准备你的兔南畅购空间...</p></div>
   if (!user) return <Navigate to={`/login?redirect=${encodeURIComponent(location.pathname + location.search)}`} replace />
   if (admin && user.role !== 'admin') return <Navigate to="/" replace />
   return children

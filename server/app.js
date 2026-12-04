@@ -197,7 +197,7 @@ function legacyPage(items, page = 1, size = 10) {
 }
 
 app.get('/api/health', (_req, res) => {
-  res.json({ ok: true, service: 'changgou-mall', time: new Date().toISOString() })
+  res.json({ ok: true, service: 'tunan-changgou-mall', time: new Date().toISOString() })
 })
 
 app.get('/api/categories', (_req, res) => {

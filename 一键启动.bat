@@ -1,10 +1,10 @@
 @echo off
 chcp 65001 >nul
 cd /d "%~dp0"
-title 畅购商城 - 本地启动
+title 兔南畅购商城 - 本地启动
 echo.
 echo  ========================================
-echo    畅购商城 CHANGGOU MALL  一键启动
+echo    兔南畅购商城 TUNAN CHANGGOU MALL  一键启动
 echo  ========================================
 echo.
 
