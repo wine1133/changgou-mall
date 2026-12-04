@@ -1,0 +1,896 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "手机数码",
+      "slug": "digital",
+      "description": "前沿科技，智享生活",
+      "icon": "Smartphone",
+      "color": "#eef4ff",
+      "productCount": 4
+    },
+    {
+      "id": 2,
+      "name": "电脑办公",
+      "slug": "computer",
+      "description": "高效装备，灵感随行",
+      "icon": "Laptop",
+      "color": "#edf8f4",
+      "productCount": 3
+    },
+    {
+      "id": 3,
+      "name": "家用电器",
+      "slug": "appliance",
+      "description": "聪明家电，轻松日常",
+      "icon": "CookingPot",
+      "color": "#fff3e8",
+      "productCount": 2
+    },
+    {
+      "id": 4,
+      "name": "服饰鞋包",
+      "slug": "fashion",
+      "description": "自在穿搭，表达自我",
+      "icon": "Shirt",
+      "color": "#fff0f3",
+      "productCount": 3
+    },
+    {
+      "id": 5,
+      "name": "美妆个护",
+      "slug": "beauty",
+      "description": "温柔呵护，焕发光采",
+      "icon": "Sparkles",
+      "color": "#fdf1fa",
+      "productCount": 3
+    },
+    {
+      "id": 6,
+      "name": "食品生鲜",
+      "slug": "food",
+      "description": "新鲜滋味，认真生活",
+      "icon": "Apple",
+      "color": "#fff6e8",
+      "productCount": 1
+    },
+    {
+      "id": 7,
+      "name": "运动户外",
+      "slug": "sports",
+      "description": "去野去动，拥抱活力",
+      "icon": "Dumbbell",
+      "color": "#eef8ff",
+      "productCount": 2
+    },
+    {
+      "id": 8,
+      "name": "家居家装",
+      "slug": "home",
+      "description": "理想居所，从心布置",
+      "icon": "Armchair",
+      "color": "#f3f1ff",
+      "productCount": 2
+    }
+  ],
+  "products": [
+    {
+      "id": 20,
+      "merchantId": 4,
+      "typeId": 4,
+      "name": "轻暖羊毛混纺围巾",
+      "subtitle": "柔软亲肤 · 秋冬氛围感加分",
+      "description": "轻暖羊毛混纺围巾，为日常带来恰到好处的品质升级。柔软亲肤 · 秋冬氛围感加分。畅购商城严选正品，支持 7 天无理由退换，并由品牌官方提供完整售后服务。",
+      "price": 16900,
+      "originalPrice": 25900,
+      "stock": 146,
+      "sales": 1388,
+      "rating": 4.8,
+      "image": "/images/products/scarf.jpg",
+      "images": [
+        "/images/products/scarf.jpg"
+      ],
+      "tag": "秋冬上新",
+      "featured": false,
+      "active": true,
+      "specs": [
+        "70% 羊毛混纺",
+        "细腻亲肤不扎",
+        "180 × 35cm",
+        "礼盒包装"
+      ],
+      "createdAt": "2026-12-04 10:30:30",
+      "merchantName": "栖居生活馆",
+      "merchantShortName": "栖居生活",
+      "merchantRating": 4.8,
+      "merchantColor": "#2f8f6b",
+      "typeName": "服饰鞋包",
+      "typeSlug": "fashion",
+      "typeIcon": "Shirt"
+    },
+    {
+      "id": 19,
+      "merchantId": 4,
+      "typeId": 7,
+      "name": "天然橡胶防滑瑜伽垫",
+      "subtitle": "加厚缓冲 · 陪你完成每一次伸展",
+      "description": "天然橡胶防滑瑜伽垫，为日常带来恰到好处的品质升级。加厚缓冲 · 陪你完成每一次伸展。畅购商城严选正品，支持 7 天无理由退换，并由品牌官方提供完整售后服务。",
+      "price": 10900,
+      "originalPrice": 16900,
+      "stock": 320,
+      "sales": 2764,
+      "rating": 4.7,
+      "image": "/images/products/yoga.jpg",
+      "images": [
+        "/images/products/yoga.jpg"
+      ],
+      "tag": "运动焕新",
+      "featured": false,
+      "active": true,
+      "specs": [
+        "5mm 舒适厚度",
+        "天然橡胶底面",
+        "双面防滑纹理",
+        "附赠收纳绑带"
+      ],
+      "createdAt": "2026-12-04 10:30:30",
+      "merchantName": "栖居生活馆",
+      "merchantShortName": "栖居生活",
+      "merchantRating": 4.8,
+      "merchantColor": "#2f8f6b",
+      "typeName": "运动户外",
+      "typeSlug": "sports",
+      "typeIcon": "Dumbbell"
+    },
+    {
+      "id": 18,
+      "merchantId": 2,
+      "typeId": 2,
+      "name": "三模机械键盘",
+      "subtitle": "Gasket 结构 · 办公游戏两相宜",
+      "description": "三模机械键盘，为日常带来恰到好处的品质升级。Gasket 结构 · 办公游戏两相宜。畅购商城严选正品，支持 7 天无理由退换，并由品牌官方提供完整售后服务。",
+      "price": 39900,
+      "originalPrice": 52900,
+      "stock": 194,
+      "sales": 1105,
+      "rating": 4.8,
+      "image": "/images/products/keyboard.jpg",
+      "images": [
+        "/images/products/keyboard.jpg"
+      ],
+      "tag": "桌面美学",
+      "featured": false,
+      "active": true,
+      "specs": [
+        "蓝牙 / 2.4G / 有线",
+        "Gasket 软弹结构",
+        "全键热插拔",
+        "PBT 键帽"
+      ],
+      "createdAt": "2026-12-04 10:30:30",
+      "merchantName": "极客数码旗舰店",
+      "merchantShortName": "极客数码",
+      "merchantRating": 4.9,
+      "merchantColor": "#2368e8",
+      "typeName": "电脑办公",
+      "typeSlug": "computer",
+      "typeIcon": "Laptop"
+    },
+    {
+      "id": 17,
+      "merchantId": 1,
+      "typeId": 3,
+      "name": "智能空气炸锅 5L",
+      "subtitle": "少油更酥脆 · 一键解锁百道菜",
+      "description": "智能空气炸锅 5L，为日常带来恰到好处的品质升级。少油更酥脆 · 一键解锁百道菜。畅购商城严选正品，支持 7 天无理由退换，并由品牌官方提供完整售后服务。",
+      "price": 29900,
+      "originalPrice": 39900,
+      "stock": 166,
+      "sales": 2117,
+      "rating": 4.7,
+      "image": "/images/products/airfryer.jpg",
+      "images": [
+        "/images/products/airfryer.jpg"
+      ],
+      "tag": "厨房神器",
+      "featured": false,
+      "active": true,
+      "specs": [
+        "5L 大容量",
+        "360° 热风循环",
+        "可视窗口",
+        "8 大智能菜单"
+      ],
+      "createdAt": "2026-12-04 10:30:30",
+      "merchantName": "畅购自营旗舰店",
+      "merchantShortName": "畅购自营",
+      "merchantRating": 4.9,
+      "merchantColor": "#ff4b2b",
+      "typeName": "家用电器",
+      "typeSlug": "appliance",
+      "typeIcon": "CookingPot"
+    },
+    {
+      "id": 16,
+      "merchantId": 3,
+      "typeId": 5,
+      "name": "木质调淡香水 50ml",
+      "subtitle": "雪松与琥珀 · 清冷又有温度",
+      "description": "木质调淡香水 50ml，为日常带来恰到好处的品质升级。雪松与琥珀 · 清冷又有温度。畅购商城严选正品，支持 7 天无理由退换，并由品牌官方提供完整售后服务。",
+      "price": 49900,
+      "originalPrice": 69900,
+      "stock": 88,
+      "sales": 932,
+      "rating": 4.8,
+      "image": "/images/products/perfume.jpg",
+      "images": [
+        "/images/products/perfume.jpg"
+      ],
+      "tag": "气味收藏",
+      "featured": false,
+      "active": true,
+      "specs": [
+        "前调：佛手柑",
+        "中调：雪松",
+        "后调：琥珀",
+        "留香约 8 小时"
+      ],
+      "createdAt": "2026-12-04 10:30:30",
+      "merchantName": "花漾个护旗舰店",
+      "merchantShortName": "花漾个护",
+      "merchantRating": 4.8,
+      "merchantColor": "#e6538d",
+      "typeName": "美妆个护",
+      "typeSlug": "beauty",
+      "typeIcon": "Sparkles"
+    },
+    {
+      "id": 15,
+      "merchantId": 4,
+      "typeId": 8,
+      "name": "氛围感蘑菇台灯",
+      "subtitle": "三档调光 · 温柔照亮每个夜晚",
+      "description": "氛围感蘑菇台灯，为日常带来恰到好处的品质升级。三档调光 · 温柔照亮每个夜晚。畅购商城严选正品，支持 7 天无理由退换，并由品牌官方提供完整售后服务。",
+      "price": 15900,
+      "originalPrice": 23900,
+      "stock": 210,
+      "sales": 1723,
+      "rating": 4.7,
+      "image": "/images/products/lamp.jpg",
+      "images": [
+        "/images/products/lamp.jpg"
+      ],
+      "tag": "氛围好物",
+      "featured": false,
+      "active": true,
+      "specs": [
+        "无级调光",
+        "Ra95 高显色",
+        "触控开关",
+        "Type-C 供电"
+      ],
+      "createdAt": "2026-12-04 10:30:30",
+      "merchantName": "栖居生活馆",
+      "merchantShortName": "栖居生活",
+      "merchantRating": 4.8,
+      "merchantColor": "#2f8f6b",
+      "typeName": "家居家装",
+      "typeSlug": "home",
+      "typeIcon": "Armchair"
+    },
+    {
+      "id": 14,
+      "merchantId": 2,
+      "typeId": 1,
+      "name": "微单旅行相机套装",
+      "subtitle": "2420 万像素 · 轻装记录远方",
+      "description": "微单旅行相机套装，为日常带来恰到好处的品质升级。2420 万像素 · 轻装记录远方。畅购商城严选正品，支持 7 天无理由退换，并由品牌官方提供完整售后服务。",
+      "price": 459900,
+      "originalPrice": 529900,
+      "stock": 37,
+      "sales": 421,
+      "rating": 4.9,
+      "image": "/images/products/camera.jpg",
+      "images": [
+        "/images/products/camera.jpg"
+      ],
+      "tag": "旅行影像",
+      "featured": false,
+      "active": true,
+      "specs": [
+        "2420 万像素全画幅",
+        "4K 60P 视频",
+        "5 轴防抖",
+        "含 28-70mm 镜头"
+      ],
+      "createdAt": "2026-12-04 10:30:30",
+      "merchantName": "极客数码旗舰店",
+      "merchantShortName": "极客数码",
+      "merchantRating": 4.9,
+      "merchantColor": "#2368e8",
+      "typeName": "手机数码",
+      "typeSlug": "digital",
+      "typeIcon": "Smartphone"
+    },
+    {
+      "id": 13,
+      "merchantId": 2,
+      "typeId": 2,
+      "name": "14 英寸高性能轻薄本",
+      "subtitle": "2.8K 高色域屏 · 全天续航",
+      "description": "14 英寸高性能轻薄本，为日常带来恰到好处的品质升级。2.8K 高色域屏 · 全天续航。畅购商城严选正品，支持 7 天无理由退换，并由品牌官方提供完整售后服务。",
+      "price": 499900,
+      "originalPrice": 599900,
+      "stock": 58,
+      "sales": 638,
+      "rating": 4.8,
+      "image": "/images/products/laptop.jpg",
+      "images": [
+        "/images/products/laptop.jpg"
+      ],
+      "tag": "办公优选",
+      "featured": false,
+      "active": true,
+      "specs": [
+        "16GB + 1TB SSD",
+        "2.8K 120Hz 屏幕",
+        "1.32kg 轻至随行",
+        "雷电 4 接口"
+      ],
+      "createdAt": "2026-12-04 10:30:30",
+      "merchantName": "极客数码旗舰店",
+      "merchantShortName": "极客数码",
+      "merchantRating": 4.9,
+      "merchantColor": "#2368e8",
+      "typeName": "电脑办公",
+      "typeSlug": "computer",
+      "typeIcon": "Laptop"
+    },
+    {
+      "id": 12,
+      "merchantId": 1,
+      "typeId": 4,
+      "name": "纯棉宽松基础 T 恤",
+      "subtitle": "260g 重磅棉 · 挺括不透",
+      "description": "纯棉宽松基础 T 恤，为日常带来恰到好处的品质升级。260g 重磅棉 · 挺括不透。畅购商城严选正品，支持 7 天无理由退换，并由品牌官方提供完整售后服务。",
+      "price": 7900,
+      "originalPrice": 12900,
+      "stock": 390,
+      "sales": 6802,
+      "rating": 4.6,
+      "image": "/images/products/tshirt.jpg",
+      "images": [
+        "/images/products/tshirt.jpg"
+      ],
+      "tag": "百搭基础款",
+      "featured": false,
+      "active": true,
+      "specs": [
+        "100% 新疆长绒棉",
+        "260g 重磅面料",
+        "落肩宽松版型",
+        "4 色可选"
+      ],
+      "createdAt": "2026-12-04 10:30:30",
+      "merchantName": "畅购自营旗舰店",
+      "merchantShortName": "畅购自营",
+      "merchantRating": 4.9,
+      "merchantColor": "#ff4b2b",
+      "typeName": "服饰鞋包",
+      "typeSlug": "fashion",
+      "typeIcon": "Shirt"
+    },
+    {
+      "id": 11,
+      "merchantId": 1,
+      "typeId": 6,
+      "name": "每日坚果轻享礼盒",
+      "subtitle": "7 种坚果果干 · 独立锁鲜装",
+      "description": "每日坚果轻享礼盒，为日常带来恰到好处的品质升级。7 种坚果果干 · 独立锁鲜装。畅购商城严选正品，支持 7 天无理由退换，并由品牌官方提供完整售后服务。",
+      "price": 8900,
+      "originalPrice": 12900,
+      "stock": 480,
+      "sales": 5260,
+      "rating": 4.8,
+      "image": "/images/products/nuts.jpg",
+      "images": [
+        "/images/products/nuts.jpg"
+      ],
+      "tag": "囤货必备",
+      "featured": false,
+      "active": true,
+      "specs": [
+        "30 袋独立包装",
+        "0 添加蔗糖",
+        "充氮锁鲜",
+        "每日一袋"
+      ],
+      "createdAt": "2026-12-04 10:30:30",
+      "merchantName": "畅购自营旗舰店",
+      "merchantShortName": "畅购自营",
+      "merchantRating": 4.9,
+      "merchantColor": "#ff4b2b",
+      "typeName": "食品生鲜",
+      "typeSlug": "food",
+      "typeIcon": "Apple"
+    },
+    {
+      "id": 10,
+      "merchantId": 3,
+      "typeId": 5,
+      "name": "声波净澈电动牙刷",
+      "subtitle": "五档净齿 · 90 天超长续航",
+      "description": "声波净澈电动牙刷，为日常带来恰到好处的品质升级。五档净齿 · 90 天超长续航。畅购商城严选正品，支持 7 天无理由退换，并由品牌官方提供完整售后服务。",
+      "price": 19900,
+      "originalPrice": 29900,
+      "stock": 285,
+      "sales": 3068,
+      "rating": 4.7,
+      "image": "/images/products/toothbrush.jpg",
+      "images": [
+        "/images/products/toothbrush.jpg"
+      ],
+      "tag": "个护精选",
+      "featured": false,
+      "active": true,
+      "specs": [
+        "每分钟 38000 次振动",
+        "5 种清洁模式",
+        "IPX8 全身防水",
+        "附赠 2 支刷头"
+      ],
+      "createdAt": "2026-12-04 10:30:30",
+      "merchantName": "花漾个护旗舰店",
+      "merchantShortName": "花漾个护",
+      "merchantRating": 4.8,
+      "merchantColor": "#e6538d",
+      "typeName": "美妆个护",
+      "typeSlug": "beauty",
+      "typeIcon": "Sparkles"
+    },
+    {
+      "id": 9,
+      "merchantId": 2,
+      "typeId": 2,
+      "name": "4K 超清智能投影仪",
+      "subtitle": "自动对焦 · 客厅秒变私人影院",
+      "description": "4K 超清智能投影仪，为日常带来恰到好处的品质升级。自动对焦 · 客厅秒变私人影院。畅购商城严选正品，支持 7 天无理由退换，并由品牌官方提供完整售后服务。",
+      "price": 249900,
+      "originalPrice": 299900,
+      "stock": 72,
+      "sales": 742,
+      "rating": 4.8,
+      "image": "/images/products/projector.jpg",
+      "images": [
+        "/images/products/projector.jpg"
+      ],
+      "tag": "影音升级",
+      "featured": true,
+      "active": true,
+      "specs": [
+        "4K 物理分辨率",
+        "2200 ANSI 流明",
+        "自动梯形校正",
+        "杜比音效"
+      ],
+      "createdAt": "2026-12-04 10:30:30",
+      "merchantName": "极客数码旗舰店",
+      "merchantShortName": "极客数码",
+      "merchantRating": 4.9,
+      "merchantColor": "#2368e8",
+      "typeName": "电脑办公",
+      "typeSlug": "computer",
+      "typeIcon": "Laptop"
+    },
+    {
+      "id": 8,
+      "merchantId": 4,
+      "typeId": 8,
+      "name": "北欧原木休闲单椅",
+      "subtitle": "白蜡木框架 · 久坐依旧松弛",
+      "description": "北欧原木休闲单椅，为日常带来恰到好处的品质升级。白蜡木框架 · 久坐依旧松弛。畅购商城严选正品，支持 7 天无理由退换，并由品牌官方提供完整售后服务。",
+      "price": 89900,
+      "originalPrice": 129900,
+      "stock": 43,
+      "sales": 516,
+      "rating": 4.7,
+      "image": "/images/products/chair.jpg",
+      "images": [
+        "/images/products/chair.jpg"
+      ],
+      "tag": "设计师款",
+      "featured": true,
+      "active": true,
+      "specs": [
+        "北美白蜡木",
+        "高回弹海绵",
+        "亲肤棉麻面料",
+        "整装发货"
+      ],
+      "createdAt": "2026-12-04 10:30:30",
+      "merchantName": "栖居生活馆",
+      "merchantShortName": "栖居生活",
+      "merchantRating": 4.8,
+      "merchantColor": "#2f8f6b",
+      "typeName": "家居家装",
+      "typeSlug": "home",
+      "typeIcon": "Armchair"
+    },
+    {
+      "id": 7,
+      "merchantId": 3,
+      "typeId": 5,
+      "name": "植萃修护精华水",
+      "subtitle": "舒缓补水 · 敏感肌安心用",
+      "description": "植萃修护精华水，为日常带来恰到好处的品质升级。舒缓补水 · 敏感肌安心用。畅购商城严选正品，支持 7 天无理由退换，并由品牌官方提供完整售后服务。",
+      "price": 21900,
+      "originalPrice": 32900,
+      "stock": 342,
+      "sales": 4621,
+      "rating": 4.9,
+      "image": "/images/products/skincare.jpg",
+      "images": [
+        "/images/products/skincare.jpg"
+      ],
+      "tag": "口碑好物",
+      "featured": true,
+      "active": true,
+      "specs": [
+        "积雪草精粹",
+        "透明质酸钠",
+        "无酒精配方",
+        "150ml"
+      ],
+      "createdAt": "2026-12-04 10:30:30",
+      "merchantName": "花漾个护旗舰店",
+      "merchantShortName": "花漾个护",
+      "merchantRating": 4.8,
+      "merchantColor": "#e6538d",
+      "typeName": "美妆个护",
+      "typeSlug": "beauty",
+      "typeIcon": "Sparkles"
+    },
+    {
+      "id": 6,
+      "merchantId": 2,
+      "typeId": 1,
+      "name": "极简轻盈智能手表",
+      "subtitle": "全天候健康监测 · 14 天续航",
+      "description": "极简轻盈智能手表，为日常带来恰到好处的品质升级。全天候健康监测 · 14 天续航。畅购商城严选正品，支持 7 天无理由退换，并由品牌官方提供完整售后服务。",
+      "price": 79900,
+      "originalPrice": 109900,
+      "stock": 154,
+      "sales": 1875,
+      "rating": 4.8,
+      "image": "/images/products/watch.jpg",
+      "images": [
+        "/images/products/watch.jpg"
+      ],
+      "tag": "智能生活",
+      "featured": true,
+      "active": true,
+      "specs": [
+        "1.43 英寸 AMOLED",
+        "心率与血氧监测",
+        "100+ 运动模式",
+        "5ATM 防水"
+      ],
+      "createdAt": "2026-12-04 10:30:30",
+      "merchantName": "极客数码旗舰店",
+      "merchantShortName": "极客数码",
+      "merchantRating": 4.9,
+      "merchantColor": "#2368e8",
+      "typeName": "手机数码",
+      "typeSlug": "digital",
+      "typeIcon": "Smartphone"
+    },
+    {
+      "id": 5,
+      "merchantId": 4,
+      "typeId": 7,
+      "name": "城市通勤轻量双肩包",
+      "subtitle": "防泼水面料 · 15.6 英寸电脑仓",
+      "description": "城市通勤轻量双肩包，为日常带来恰到好处的品质升级。防泼水面料 · 15.6 英寸电脑仓。畅购商城严选正品，支持 7 天无理由退换，并由品牌官方提供完整售后服务。",
+      "price": 29900,
+      "originalPrice": 49900,
+      "stock": 127,
+      "sales": 1286,
+      "rating": 4.7,
+      "image": "/images/products/backpack.jpg",
+      "images": [
+        "/images/products/backpack.jpg"
+      ],
+      "tag": "通勤推荐",
+      "featured": false,
+      "active": true,
+      "specs": [
+        "防泼水尼龙面料",
+        "独立电脑保护仓",
+        "人体工学减压背板",
+        "可套拉杆箱"
+      ],
+      "createdAt": "2026-12-04 10:30:30",
+      "merchantName": "栖居生活馆",
+      "merchantShortName": "栖居生活",
+      "merchantRating": 4.8,
+      "merchantColor": "#2f8f6b",
+      "typeName": "运动户外",
+      "typeSlug": "sports",
+      "typeIcon": "Dumbbell"
+    },
+    {
+      "id": 4,
+      "merchantId": 1,
+      "typeId": 3,
+      "name": "意式半自动咖啡机",
+      "subtitle": "20Bar 萃取 · 在家喝到精品咖啡",
+      "description": "意式半自动咖啡机，为日常带来恰到好处的品质升级。20Bar 萃取 · 在家喝到精品咖啡。畅购商城严选正品，支持 7 天无理由退换，并由品牌官方提供完整售后服务。",
+      "price": 129900,
+      "originalPrice": 179900,
+      "stock": 64,
+      "sales": 896,
+      "rating": 4.9,
+      "image": "/images/products/coffee.jpg",
+      "images": [
+        "/images/products/coffee.jpg"
+      ],
+      "tag": "生活美学",
+      "featured": true,
+      "active": true,
+      "specs": [
+        "20Bar 高压萃取",
+        "蒸汽奶泡系统",
+        "1.5L 可拆水箱",
+        "不锈钢机身"
+      ],
+      "createdAt": "2026-12-04 10:30:30",
+      "merchantName": "畅购自营旗舰店",
+      "merchantShortName": "畅购自营",
+      "merchantRating": 4.9,
+      "merchantColor": "#ff4b2b",
+      "typeName": "家用电器",
+      "typeSlug": "appliance",
+      "typeIcon": "CookingPot"
+    },
+    {
+      "id": 3,
+      "merchantId": 1,
+      "typeId": 4,
+      "name": "复古厚底休闲运动鞋",
+      "subtitle": "轻量回弹 · 全天舒适不累脚",
+      "description": "复古厚底休闲运动鞋，为日常带来恰到好处的品质升级。轻量回弹 · 全天舒适不累脚。畅购商城严选正品，支持 7 天无理由退换，并由品牌官方提供完整售后服务。",
+      "price": 39900,
+      "originalPrice": 59900,
+      "stock": 235,
+      "sales": 3215,
+      "rating": 4.8,
+      "image": "/images/products/shoes.jpg",
+      "images": [
+        "/images/products/shoes.jpg"
+      ],
+      "tag": "限时直降",
+      "featured": true,
+      "active": true,
+      "specs": [
+        "头层牛皮拼接鞋面",
+        "高弹缓震中底",
+        "防滑耐磨橡胶底",
+        "多色可选"
+      ],
+      "createdAt": "2026-12-04 10:30:30",
+      "merchantName": "畅购自营旗舰店",
+      "merchantShortName": "畅购自营",
+      "merchantRating": 4.9,
+      "merchantColor": "#ff4b2b",
+      "typeName": "服饰鞋包",
+      "typeSlug": "fashion",
+      "typeIcon": "Shirt"
+    },
+    {
+      "id": 2,
+      "merchantId": 2,
+      "typeId": 1,
+      "name": "星曜轻薄智能手机",
+      "subtitle": "1 亿像素影像 · 120Hz 高刷屏",
+      "description": "星曜轻薄智能手机，为日常带来恰到好处的品质升级。1 亿像素影像 · 120Hz 高刷屏。畅购商城严选正品，支持 7 天无理由退换，并由品牌官方提供完整售后服务。",
+      "price": 399900,
+      "originalPrice": 459900,
+      "stock": 96,
+      "sales": 1652,
+      "rating": 4.8,
+      "image": "/images/products/phone.jpg",
+      "images": [
+        "/images/products/phone.jpg"
+      ],
+      "tag": "新品首发",
+      "featured": true,
+      "active": true,
+      "specs": [
+        "12GB + 256GB",
+        "6.67 英寸 OLED 屏幕",
+        "5000mAh 长续航",
+        "支持 80W 闪充"
+      ],
+      "createdAt": "2026-12-04 10:30:30",
+      "merchantName": "极客数码旗舰店",
+      "merchantShortName": "极客数码",
+      "merchantRating": 4.9,
+      "merchantColor": "#2368e8",
+      "typeName": "手机数码",
+      "typeSlug": "digital",
+      "typeIcon": "Smartphone"
+    },
+    {
+      "id": 1,
+      "merchantId": 2,
+      "typeId": 1,
+      "name": "云感 Pro 降噪头戴耳机",
+      "subtitle": "40dB 深度降噪 · 60 小时续航",
+      "description": "云感 Pro 降噪头戴耳机，为日常带来恰到好处的品质升级。40dB 深度降噪 · 60 小时续航。畅购商城严选正品，支持 7 天无理由退换，并由品牌官方提供完整售后服务。",
+      "price": 89900,
+      "originalPrice": 129900,
+      "stock": 186,
+      "sales": 2380,
+      "rating": 4.9,
+      "image": "/images/products/headphones.jpg",
+      "images": [
+        "/images/products/headphones.jpg"
+      ],
+      "tag": "年度爆款",
+      "featured": true,
+      "active": true,
+      "specs": [
+        "蓝牙 5.4 稳定连接",
+        "40mm 动圈单元",
+        "自适应主动降噪",
+        "快充 10 分钟听 5 小时"
+      ],
+      "createdAt": "2026-12-04 10:30:30",
+      "merchantName": "极客数码旗舰店",
+      "merchantShortName": "极客数码",
+      "merchantRating": 4.9,
+      "merchantColor": "#2368e8",
+      "typeName": "手机数码",
+      "typeSlug": "digital",
+      "typeIcon": "Smartphone"
+    }
+  ],
+  "brands": [
+    {
+      "id": 1,
+      "name": "畅购严选",
+      "image": "/brands/changgou.svg",
+      "letter": "C",
+      "seq": 10,
+      "active": true,
+      "createdAt": "2026-12-04 10:30:30"
+    },
+    {
+      "id": 2,
+      "name": "极客数码",
+      "image": "/brands/geek.svg",
+      "letter": "G",
+      "seq": 20,
+      "active": true,
+      "createdAt": "2026-12-04 10:30:30"
+    },
+    {
+      "id": 3,
+      "name": "花漾个护",
+      "image": "/brands/flora.svg",
+      "letter": "H",
+      "seq": 30,
+      "active": true,
+      "createdAt": "2026-12-04 10:30:30"
+    },
+    {
+      "id": 4,
+      "name": "栖居生活",
+      "image": "/brands/dwell.svg",
+      "letter": "Q",
+      "seq": 40,
+      "active": true,
+      "createdAt": "2026-12-04 10:30:30"
+    },
+    {
+      "id": 5,
+      "name": "光年科技",
+      "image": "/brands/lightyear.svg",
+      "letter": "L",
+      "seq": 50,
+      "active": true,
+      "createdAt": "2026-12-04 10:30:30"
+    },
+    {
+      "id": 6,
+      "name": "山岚食品",
+      "image": "/brands/mountain.svg",
+      "letter": "S",
+      "seq": 60,
+      "active": true,
+      "createdAt": "2026-12-04 10:30:30"
+    },
+    {
+      "id": 7,
+      "name": "轻野运动",
+      "image": "/brands/wild.svg",
+      "letter": "Y",
+      "seq": 70,
+      "active": true,
+      "createdAt": "2026-12-04 10:30:30"
+    },
+    {
+      "id": 8,
+      "name": "日常研究所",
+      "image": "/brands/daily.svg",
+      "letter": "R",
+      "seq": 80,
+      "active": true,
+      "createdAt": "2026-12-04 10:30:30"
+    }
+  ],
+  "merchants": [
+    {
+      "id": 1,
+      "name": "畅购自营旗舰店",
+      "shortName": "畅购自营"
+    },
+    {
+      "id": 2,
+      "name": "极客数码旗舰店",
+      "shortName": "极客数码"
+    },
+    {
+      "id": 3,
+      "name": "花漾个护旗舰店",
+      "shortName": "花漾个护"
+    },
+    {
+      "id": 4,
+      "name": "栖居生活馆",
+      "shortName": "栖居生活"
+    }
+  ],
+  "types": [
+    {
+      "id": 1,
+      "name": "手机数码",
+      "slug": "digital"
+    },
+    {
+      "id": 2,
+      "name": "电脑办公",
+      "slug": "computer"
+    },
+    {
+      "id": 3,
+      "name": "家用电器",
+      "slug": "appliance"
+    },
+    {
+      "id": 4,
+      "name": "服饰鞋包",
+      "slug": "fashion"
+    },
+    {
+      "id": 5,
+      "name": "美妆个护",
+      "slug": "beauty"
+    },
+    {
+      "id": 6,
+      "name": "食品生鲜",
+      "slug": "food"
+    },
+    {
+      "id": 7,
+      "name": "运动户外",
+      "slug": "sports"
+    },
+    {
+      "id": 8,
+      "name": "家居家装",
+      "slug": "home"
+    }
+  ]
+}
